@@ -1,0 +1,114 @@
+{
+  "business_name": "Handyman in OC",
+  "alternate_name": "OC Handyman",
+  "phone": "(949) 228-0707",
+  "email": "handyocman@gmail.com",
+  "address": null,
+  "hours": "Monday\u2014Saturday: 9:00AM \u2013 8:00PM, Sundays: Closed",
+  "tagline": "Your Friendly Neighborhood Handyman. Serving Orange County locals for all their handyman needs, from furniture assembly to light fixture replacements and more. Quality work you can see.",
+  "about_text": "We provide various types of handyman services ranging from electrical and plumbing fixtures to furniture assembly and more.",
+  "service_area": "All of Orange County, California",
+  "service_area_cities": [
+    "Aliso Viejo", "Capistrano Beach", "Corona Del Mar", "Costa Mesa", "Dana Point",
+    "Foothill Ranch", "Fountain Valley", "Huntington Beach", "Irvine", "Ladera Ranch",
+    "Laguna Beach", "Laguna Hills", "Laguna Niguel", "Laguna Woods", "Lake Forest",
+    "Mission Viejo", "Newport Beach", "Newport Coast", "Rancho Santa Margarita",
+    "San Clemente", "San Juan Capistrano", "Santa Ana", "Trabuco Canyon", "Tustin"
+  ],
+  "services": [
+    {
+      "name": "TV Mounting",
+      "description": "Transform your home entertainment experience with our top-tier TV mounting solutions. Our experts combine precision, safety, and aesthetic finesse to create the perfect viewing setup for your space. We specialize in mounting TVs of all sizes and types, ensuring they\u2019re perfectly positioned for optimal viewing. We also handle cable management and soundbar installation.",
+      "highlights": [
+        "Professional Expertise: years of experience with wide range of TV models on various surfaces",
+        "Tailored Solutions: we assess your space and preferences",
+        "Safety First: safety protocols to ensure your TV is securely mounted",
+        "Aesthetic Excellence: concealing cables for a clean, polished look",
+        "Cable Management: organize and conceal cables for a clutter-free setup",
+        "Soundbar Installation: complete your home theater experience"
+      ]
+    },
+    {
+      "name": "Electrical Fixtures",
+      "description": "While we are not licensed to do electrical work we are able to do many projects that deal with changing out electrical fixtures. These include but are not limited to Camera Doorbells, Ceiling Fans and Lights, Light switches, electrical sockets, security equipment, and much more. We also mount TV\u2019s and Sound Bars along with in wire concealment.",
+      "highlights": [
+        "Camera Doorbells (e.g., Ring)",
+        "Ceiling Fans and Lights",
+        "Light switches and electrical sockets",
+        "Security equipment",
+        "TV and Sound Bar mounting with wire concealment"
+      ],
+      "note": "Wire concealment cost is extra from TV mounting and will need to be checked beforehand to see if wall is possible wire concealment."
+    },
+    {
+      "name": "Furniture Assembly",
+      "description": "Do you order lots of large items from Amazon, Wayfair, or Ikea? We offer affordable assembly services at rates better than Wayfair, Amazon, or Ikea. We are quick to you, often sameday assembly when your item(s) arrive. We know how to assemble your items properly and carefully.",
+      "pricing": {
+        "Living Room": {
+          "Sofas, Sectionals": "Starting at $75",
+          "Coffee Tables, Side Tables": "Starting at $40",
+          "Entertainment Centers": "Starting at $100"
+        },
+        "Bedroom": {
+          "Beds (Platform, Bunk, Adjustable)": "Starting at $85",
+          "Nightstands": "Starting at $55",
+          "Dressers, Armoires": "Starting at $90"
+        },
+        "Dining Room": {
+          "Dining Tables": "Starting at $75",
+          "Chairs (Set of 4)": "Starting at $100",
+          "Bar Stools": "Starting at $40"
+        },
+        "Office": {
+          "Desks (Standing, Traditional)": "Starting at $70",
+          "Office Chairs": "Starting at $30",
+          "Bookcases": "Starting at $60"
+        },
+        "Outdoor": {
+          "Patio Sets": "Starting at $100",
+          "Outdoor Loungers": "Starting at $50"
+        }
+      }
+    },
+    {
+      "name": "Plumbing Fixtures",
+      "description": "Leaking fixtures can cost you in your water bill and with fines if not fixed. Plumbing fixtures can be a difficult task for anyone to deal with when it comes to leaks or replacements. Getting underneath and behind sinks to change out faucets and levers can be back breaking and claustrophobic. Hiring a plumber to do the job may cost you an arm and a leg as well. Fortunately we are affordable and flexible to help you replace or fix your plumbing fixtures.",
+      "highlights": [
+        "Faucets",
+        "Shutoff valves",
+        "P-traps",
+        "Disposals",
+        "Shower and bath cartridges",
+        "Toilet valves and plunger mechanisms"
+      ]
+    }
+  ],
+  "testimonials": [],
+  "team_members": [],
+  "social_links": {
+    "facebook": "https://www.facebook.com/handymaninoc/",
+    "linkedin": "https://www.linkedin.com/company/handyman-in-oc/",
+    "instagram": "https://www.instagram.com/handymaninoc/"
+  },
+  "brand_colors": {
+    "primary": "#1a1a2e",
+    "secondary": "#e8a020",
+    "overlay": "rgba(73,73,73,0.75)"
+  },
+  "images_downloaded": [
+    "assets/images/OC-Handyman-square.png",
+    "assets/images/OC-Handyman.png",
+    "assets/images/HAMMER.png",
+    "assets/images/Orange-County-scaled.jpg",
+    "assets/images/20200212_110130-scaled.jpg",
+    "assets/images/20200312_103712-scaled.jpg",
+    "assets/images/hero.webp",
+    "assets/images/logo.webp",
+    "assets/images/logo-full.webp",
+    "assets/images/work1.webp",
+    "assets/images/work2.webp",
+    "assets/images/hammer.webp"
+  ],
+  "original_website": "https://handymaninoc.com/",
+  "scraping_notes": "WordPress site with heavy JS rendering. Homepage and service pages scraped. No testimonials or team info found on site. No physical address listed on site."
+}
